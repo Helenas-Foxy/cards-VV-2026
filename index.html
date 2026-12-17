@@ -25,8 +25,10 @@ body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-heigh
 
 header{max-width:480px;margin:0 auto}
 .stripe{height:14px;background:repeating-linear-gradient(-45deg,var(--yellow) 0 14px,var(--on-yellow) 14px 28px)}
-.head-in{padding:18px 16px 6px}
-h1{font-size:34px;line-height:1.05}
+.head-in { padding: 18px 16px 6px; text-align: center; }
+h1 { font-size: clamp(24px, 7vw, 34px); line-height: 1.15; margin: 0 auto; }
+.sub { margin: 10px auto 0; max-width: 100%; }
+
 .sub{color:var(--muted);font-size:14px;margin-top:6px}
 
 .view{display:none;padding:18px 16px 8px;max-width:480px;margin:0 auto}
@@ -116,7 +118,7 @@ nav{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:2p
   <div class="stripe"></div>
   <div class="head-in">
     <h1 class="disp">С Днём рождения,<br>Виталий Владимирович!</h1>
-    <p class="sub">Персональная открытка от Отдела сопровождения продаж. Они же офис Заселения. Они же команда быстрого реагирования.</p>
+    <p class="sub">Персональная открытка от Отдела сопровождения продаж.<br>Они же офис Заселения.<br>Они же команда быстрого реагирования.</p>
   </div>
 </header>
 
